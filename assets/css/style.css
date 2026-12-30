@@ -1905,3 +1905,30 @@ textarea.form-input::-webkit-resizer { display: none; }
   .timeline-text { max-width: 700px; }
 
 }
+
+/* publications filter pills */
+.pub-filter-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+.pub-filter-btn {
+  padding: 6px 16px;
+  font-size: var(--fs-7);
+  color: var(--light-gray);
+  background: var(--onyx);
+  border: 1px solid var(--jet);
+  border-radius: 20px;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.pub-filter-btn:hover { color: var(--orange-yellow-crayola); }
+
+.pub-filter-btn.active {
+  color: #fff;
+  background: var(--orange-yellow-crayola);
+  border-color: var(--orange-yellow-crayola);
+}

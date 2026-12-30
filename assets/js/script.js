@@ -37,3 +37,19 @@ for (let i = 0; i < navigationLinks.length; i++) {
 
   });
 }
+
+
+// publications filter
+const pubFilterBtns = document.querySelectorAll("[data-pub-filter]");
+const pubItems = document.querySelectorAll("[data-pub-tags]");
+
+pubFilterBtns.forEach(function (btn) {
+  btn.addEventListener("click", function () {
+    const key = this.dataset.pubFilter;
+    pubFilterBtns.forEach(function (b) { b.classList.toggle("active", b === btn); });
+    pubItems.forEach(function (item) {
+      const match = key === "all" || item.dataset.pubTags.split(" ").includes(key);
+      item.style.display = match ? "" : "none";
+    });
+  });
+});
