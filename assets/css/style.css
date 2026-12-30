@@ -1990,3 +1990,16 @@ textarea.form-input::-webkit-resizer { display: none; }
   .pub-item { flex-direction: column; gap: 12px; }
   .pub-thumb { flex-basis: auto; width: 100%; }
 }
+
+/* paper link next to venue */
+.timeline-list .pub-link {
+  display: inline;
+  margin-left: 6px;
+  font-size: 0.85em;
+  font-weight: var(--fw-400);
+  color: var(--light-gray-70);
+  white-space: nowrap;
+  transition: color 0.2s ease;
+}
+
+.timeline-list .pub-link:hover { color: var(--orange-yellow-crayola); }
