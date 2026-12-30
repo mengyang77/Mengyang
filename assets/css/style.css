@@ -1933,7 +1933,11 @@ textarea.form-input::-webkit-resizer { display: none; }
   border-color: var(--orange-yellow-crayola);
 }
 
-.pub-venue {
+.timeline-list .pub-venue {
+  display: inline;
   color: var(--orange-yellow-crayola);
+  font-weight: inherit;
+  font-size: inherit;
+  line-height: inherit;
   white-space: nowrap;
 }
