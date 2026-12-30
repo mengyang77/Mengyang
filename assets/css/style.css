@@ -1996,7 +1996,9 @@ textarea.form-input::-webkit-resizer { display: none; }
   display: inline;
   margin-left: 6px;
   font-size: 0.85em;
-  font-weight: var(--fw-400);
+  font-weight: var(--fw-600);
+  text-decoration: underline;
+  text-underline-offset: 2px;
   color: var(--light-gray-70);
   white-space: nowrap;
   transition: color 0.2s ease;
