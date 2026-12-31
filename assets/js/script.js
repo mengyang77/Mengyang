@@ -64,3 +64,31 @@ document.querySelectorAll("[data-abstract-toggle]").forEach(function (btn) {
     box.hidden = open;
   });
 });
+
+
+// photo lightbox
+(function () {
+  const thumbs = document.querySelectorAll("[data-lightbox]");
+  if (!thumbs.length) return;
+
+  const box = document.createElement("div");
+  box.className = "lightbox";
+  box.hidden = true;
+  box.innerHTML = "<img alt=''>";
+  document.body.appendChild(box);
+  const big = box.querySelector("img");
+
+  const close = function () { box.hidden = true; };
+
+  thumbs.forEach(function (a) {
+    a.addEventListener("click", function (e) {
+      e.preventDefault();
+      big.src = a.getAttribute("href");
+      big.alt = a.getAttribute("aria-label") || "";
+      box.hidden = false;
+    });
+  });
+
+  box.addEventListener("click", close);
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape") close(); });
+})();
