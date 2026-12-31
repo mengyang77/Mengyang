@@ -53,3 +53,14 @@ pubFilterBtns.forEach(function (btn) {
     });
   });
 });
+
+
+// publication abstract toggle
+document.querySelectorAll("[data-abstract-toggle]").forEach(function (btn) {
+  btn.addEventListener("click", function () {
+    const box = this.closest(".pub-body").querySelector(".pub-abstract");
+    const open = this.getAttribute("aria-expanded") === "true";
+    this.setAttribute("aria-expanded", String(!open));
+    box.hidden = open;
+  });
+});
