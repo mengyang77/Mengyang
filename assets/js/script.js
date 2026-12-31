@@ -21,22 +21,22 @@ const navigationLinks = document.querySelectorAll("[data-nav-link]");
 const pages = document.querySelectorAll("[data-page]");
 
 // add event to all nav link
-for (let i = 0; i < navigationLinks.length; i++) {
-  navigationLinks[i].addEventListener("click", function () {
+navigationLinks.forEach(function (link) {
+  link.addEventListener("click", function () {
+    const key = link.dataset.target || link.innerHTML.toLowerCase();
 
-    for (let i = 0; i < pages.length; i++) {
-      if ((this.dataset.target || this.innerHTML.toLowerCase()) === pages[i].dataset.page) {
-        pages[i].classList.add("active");
-        navigationLinks[i].classList.add("active");
-        window.scrollTo(0, 0);
-      } else {
-        pages[i].classList.remove("active");
-        navigationLinks[i].classList.remove("active");
-      }
-    }
+    pages.forEach(function (page) {
+      page.classList.toggle("active", page.dataset.page === key);
+    });
 
+    navigationLinks.forEach(function (l) {
+      l.classList.toggle("active", l === link);
+    });
+
+    window.scrollTo(0, 0);
   });
-}
+});
+
 
 
 // publications filter
