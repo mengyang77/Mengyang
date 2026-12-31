@@ -2084,3 +2084,9 @@ textarea.form-input::-webkit-resizer { display: none; }
 @media (min-width: 1024px) {
   .teaching .article-title { margin-top: 48px; }
 }
+
+/* bold lead-ins */
+strong.lead {
+  font-weight: var(--fw-600);
+  color: var(--white-1);
+}
