@@ -2062,3 +2062,20 @@ textarea.form-input::-webkit-resizer { display: none; }
 }
 
 .pub-abstract[hidden] { display: none; }
+
+/* teaching page bullet lists */
+.teach-list { margin-top: 2px; }
+
+.teach-list li {
+  position: relative;
+  padding-left: 16px;
+  margin-bottom: 4px;
+  list-style: none;
+}
+
+.teach-list li::before {
+  content: "\2022";
+  position: absolute;
+  left: 2px;
+  color: var(--orange-yellow-crayola);
+}
