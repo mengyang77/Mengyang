@@ -2079,3 +2079,8 @@ textarea.form-input::-webkit-resizer { display: none; }
   left: 2px;
   color: var(--orange-yellow-crayola);
 }
+
+/* long page title: keep it below the top-right navbar on desktop */
+@media (min-width: 1024px) {
+  .teaching .article-title { margin-top: 48px; }
+}
