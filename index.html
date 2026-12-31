@@ -15,7 +15,7 @@
   <!--
     - custom css link
   -->
-  <link rel="stylesheet" href="./assets/css/style.css?v=17">
+  <link rel="stylesheet" href="./assets/css/style.css?v=18">
 
   <!--
     - google font link
@@ -165,7 +165,7 @@
           </li>
 
           <li class="navbar-item">
-            <button class="navbar-link" data-nav-link>Resume</button>
+            <button class="navbar-link" data-nav-link data-target="resume">Working Experience</button>
           </li>
 
           <li class="navbar-item">
@@ -173,7 +173,7 @@
           </li>
 
           <li class="navbar-item">
-            <button class="navbar-link" data-nav-link data-target="teaching">Teaching &amp; Academic Service</button>
+            <button class="navbar-link" data-nav-link data-target="teaching">Teaching &amp; Service</button>
           </li>
 
         </ul>
@@ -293,6 +293,100 @@
                 </p>
               </div>
 
+            </li>
+
+          </ul>
+
+        </section>
+
+        <!--
+          - education & methods
+        -->
+
+        <section class="timeline">
+
+          <div class="title-wrapper">
+            <div class="icon-box">
+              <ion-icon name="book-outline"></ion-icon>
+            </div>
+
+            <h3 class="h3">Education</h3>
+          </div>
+
+          <ol class="timeline-list">
+
+            <li class="timeline-item">
+
+              <h4 class="h4 timeline-item-title">
+                The Hong Kong University of Science and Technology (Guangzhou)<br>
+                PhD in Human-Computer Interaction
+              </h4>
+
+              <span>2024 — Present</span>
+
+              <p class="timeline-text">
+                Advisor: <strong style="color: var(--orange-yellow-crayola);">Prof. Mingming Fan</strong>. Research on companion robots for older adults, focusing on nonverbal
+                behavior design.
+              </p>
+
+            </li>
+            <li class="timeline-item">
+
+              <h4 class="h4 timeline-item-title">
+                Nanjing University of Aeronautics and Astronautics<br>
+                M.Eng. Measurement and Control Technology and Instruments
+              </h4>
+
+              <span>2011 — 2014</span>
+
+              <p class="timeline-text">
+                Thesis: Research on Liquid Viscosity Sensitivity Using Love Wave Device.
+              </p>
+
+            </li>
+
+            <li class="timeline-item">
+
+              <h4 class="h4 timeline-item-title">
+                Nanjing University of Aeronautics and Astronautics<br>
+                B.Eng. Measurement and Control Technology and Instruments
+              </h4>
+
+              <span>2007 — 2011</span>
+
+              <p class="timeline-text">
+                Thesis: Collaborative Attacking Strategy of Unmanned Aerial Vehicles Based on Genetic and Particle Swarm Algorithms.
+              </p>
+
+          </ol>
+
+        </section>
+
+        <section class="skill">
+
+          <h3 class="h3 skills-title">Research Methods &amp; Tools</h3>
+
+          <ul class="skills-list content-card">
+
+            <li class="timeline-item">
+              <h4 class="h4 timeline-item-title">Qualitative Methods</h4>
+              <p class="timeline-text">In-depth interviews, focus group discussions, participatory design, co-design workshops</p>
+            </li>
+
+            <li class="timeline-item">
+              <h4 class="h4 timeline-item-title">Quantitative &amp; Mixed-Methods</h4>
+              <p class="timeline-text">Jobs to be done &amp; unmet-needs analysis, usage &amp; attitude (habits &amp; practice)
+study, consumer journey, marketing concept test, etc.</p>
+            </li>
+
+            <li class="timeline-item">
+              <h4 class="h4 timeline-item-title">Innovation Methodologies</h4>
+              <p class="timeline-text">Design Thinking, Lean Startup, Agile</p>
+            </li>
+
+              <li class="timeline-item">
+              <h4 class="h4 timeline-item-title">Technical Skills</h4>
+              <p class="timeline-text">Python, C/C++, Matlab; embedded systems based on micro-controller;</p>
             </li>
 
           </ul>
@@ -542,67 +636,10 @@
       <article class="resume" data-page="resume">
 
         <header>
-          <h2 class="h2 article-title">Resume</h2>
+          <h2 class="h2 article-title">Working Experience</h2>
         </header>
 
-        <section class="timeline">
-
-          <div class="title-wrapper">
-            <div class="icon-box">
-              <ion-icon name="book-outline"></ion-icon>
-            </div>
-
-            <h3 class="h3">Education</h3>
-          </div>
-
-          <ol class="timeline-list">
-
-            <li class="timeline-item">
-
-              <h4 class="h4 timeline-item-title">
-                The Hong Kong University of Science and Technology (Guangzhou)<br>
-                PhD in Human-Computer Interaction
-              </h4>
-
-              <span>2024 — Present</span>
-
-              <p class="timeline-text">
-                Advisor: <strong style="color: var(--orange-yellow-crayola);">Prof. Mingming Fan</strong>. Research on companion robots for older adults, focusing on nonverbal
-                behavior design.
-              </p>
-
-            </li>
-            <li class="timeline-item">
-
-              <h4 class="h4 timeline-item-title">
-                Nanjing University of Aeronautics and Astronautics<br>
-                M.Eng. Measurement and Control Technology and Instruments
-              </h4>
-
-              <span>2011 — 2014</span>
-
-              <p class="timeline-text">
-                Thesis: Research on Liquid Viscosity Sensitivity Using Love Wave Device.
-              </p>
-
-            </li>
-
-            <li class="timeline-item">
-
-              <h4 class="h4 timeline-item-title">
-                Nanjing University of Aeronautics and Astronautics<br>
-                B.Eng. Measurement and Control Technology and Instruments
-              </h4>
-
-              <span>2007 — 2011</span>
-
-              <p class="timeline-text">
-                Thesis: Collaborative Attacking Strategy of Unmanned Aerial Vehicles Based on Genetic and Particle Swarm Algorithms.
-              </p>
-
-          </ol>
-
-        </section>
+        
 
         <section class="timeline">
 
@@ -705,36 +742,7 @@
 
         </section>
 
-        <section class="skill">
-
-          <h3 class="h3 skills-title">Research Methods &amp; Tools</h3>
-
-          <ul class="skills-list content-card">
-
-            <li class="timeline-item">
-              <h4 class="h4 timeline-item-title">Qualitative Methods</h4>
-              <p class="timeline-text">In-depth interviews, focus group discussions, participatory design, co-design workshops</p>
-            </li>
-
-            <li class="timeline-item">
-              <h4 class="h4 timeline-item-title">Quantitative &amp; Mixed-Methods</h4>
-              <p class="timeline-text">Jobs to be done &amp; unmet-needs analysis, usage &amp; attitude (habits &amp; practice)
-study, consumer journey, marketing concept test, etc.</p>
-            </li>
-
-            <li class="timeline-item">
-              <h4 class="h4 timeline-item-title">Innovation Methodologies</h4>
-              <p class="timeline-text">Design Thinking, Lean Startup, Agile</p>
-            </li>
-
-              <li class="timeline-item">
-              <h4 class="h4 timeline-item-title">Technical Skills</h4>
-              <p class="timeline-text">Python, C/C++, Matlab; embedded systems based on micro-controller;</p>
-            </li>
-
-          </ul>
-
-        </section>
+        
 
       </article>
 
@@ -809,7 +817,7 @@ study, consumer journey, marketing concept test, etc.</p>
       <article class="teaching" data-page="teaching">
 
         <header>
-          <h2 class="h2 article-title">Teaching &amp; Academic Service</h2>
+          <h2 class="h2 article-title">Teaching &amp; Service</h2>
         </header>
 
         <section class="timeline">

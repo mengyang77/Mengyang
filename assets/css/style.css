@@ -2082,7 +2082,8 @@ textarea.form-input::-webkit-resizer { display: none; }
 
 /* long page title: keep it below the top-right navbar on desktop */
 @media (min-width: 1024px) {
-  .teaching .article-title { margin-top: 48px; }
+  .teaching .article-title,
+  [data-page="resume"] .article-title { margin-top: 48px; }
 }
 
 /* bold lead-ins */
